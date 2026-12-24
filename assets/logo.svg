@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="badgeBg" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#FDF4F6"/>
+      <stop offset="100%" stop-color="#F0D8DF"/>
+    </linearGradient>
+    <linearGradient id="petalMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D495A6"/>
+      <stop offset="50%" stop-color="#B05D72"/>
+      <stop offset="100%" stop-color="#8C4259"/>
+    </linearGradient>
+    <linearGradient id="petalLight" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C98395"/>
+      <stop offset="100%" stop-color="#F3D5DD"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft rounded porcelain tile with ~10% margin and contrast rim for both light & dark UI -->
+  <rect x="13" y="13" width="102" height="102" rx="28" fill="url(#badgeBg)" stroke="#9A5366" stroke-opacity="0.38" stroke-width="2"/>
+
+  <!-- Geometric Editorial Rose Emblem -->
+  <g transform="translate(64 64)">
+    <circle r="31" fill="none" stroke="#A45368" stroke-opacity="0.22" stroke-width="1.2"/>
+    <path d="M 0,-29 C 13,-19 13,-3 0,0 C -13,-3 -13,-19 0,-29 Z" fill="url(#petalMain)" opacity="0.92"/>
+    <path d="M 0,-29 C 13,-19 13,-3 0,0 C -13,-3 -13,-19 0,-29 Z" fill="url(#petalLight)" opacity="0.88" transform="rotate(72)"/>
+    <path d="M 0,-29 C 13,-19 13,-3 0,0 C -13,-3 -13,-19 0,-29 Z" fill="url(#petalMain)" opacity="0.84" transform="rotate(144)"/>
+    <path d="M 0,-29 C 13,-19 13,-3 0,0 C -13,-3 -13,-19 0,-29 Z" fill="url(#petalLight)" opacity="0.88" transform="rotate(216)"/>
+    <path d="M 0,-29 C 13,-19 13,-3 0,0 C -13,-3 -13,-19 0,-29 Z" fill="url(#petalMain)" opacity="0.84" transform="rotate(288)"/>
+    <circle r="7.5" fill="#FFFDFD" stroke="#A45368" stroke-width="1.6"/>
+    <circle r="3.1" fill="#A45368"/>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+{
+  "id": "atelier-rose",
+  "label": "Atelier Rose",
+  "mode": "light",
+  "seeds": {
+    "background": "#FDF4F6",
+    "foreground": "#312126",
+    "primary": "#AA3458",
+    "primaryForeground": "#FFFDFE",
+    "codeForeground": "#9E2B50",
+    "sidebar": "#F7E5EB",
+    "card": "#FFFBFC",
+    "homeGlow": "#E884A466",
+    "border": "#B540662E",
+    "cardBorder": "#B540663D",
+    "link": "#9C2F53",
+    "success": "#2D6A4E",
+    "warning": "#8A5212",
+    "error": "#A63244",
+    "sidebarStrong": "#F1D7E0",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#A6345958",
+    "cardBorderStrong": "#A6345970"
+  },
+  "syntax": {
+    "comment": "#786068",
+    "punctuation": "#5A444C",
+    "property": "#2A6B70",
+    "deleted": "#A63244",
+    "inserted": "#2D6A4E",
+    "tag": "#A6443F",
+    "constant": "#62458C",
+    "number": "#944D18",
+    "string": "#2D6A4E",
+    "attrName": "#824075",
+    "builtin": "#42518A",
+    "operator": "#7A3F57",
+    "variable": "#312126",
+    "attrValue": "#2D6A4E",
+    "keyword": "#AD2B55",
+    "function": "#28618E",
+    "className": "#785914",
+    "regex": "#9E3E2E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
