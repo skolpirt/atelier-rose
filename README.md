@@ -2,6 +2,9 @@
 
 A luminous light UI theme plugin for **Antigravity** crafted on warm blush porcelain, muted dusty-rose accents, watercolor-mineral syntax highlighting, and subtle zero-JS animated SVG wallpapers.
 
+<img width="2688" height="1512" alt="Gemini_Generated_Image(1)" src="https://github.com/user-attachments/assets/5878df13-d63f-459d-862e-a6fd59e1215f" />
+
+
 ## Highlights
 
 - **Warm porcelain palette** with WCAG AA contrast across surfaces, body text, buttons, links, code, and Strong contrast overrides (`sidebarStrong`, `cardStrong`, `borderStrong`, `cardBorderStrong`).
