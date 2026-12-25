@@ -1,12 +1,12 @@
 {
   "name": "atelier-rose",
   "displayName": "Atelier Rose",
-  "version": "1.0.0",
-  "description": "A serene, luminous light theme built on warm alabaster porcelain, muted dusty-rose accents, watercolor-mineral syntax highlighting, and subtle GPU-friendly animated silk wallpapers.",
+  "version": "1.1.0",
+  "description": "A paired light & dark UI theme suite built on blush porcelain (Light) and velvet plum-obsidian (Dark), dusty-rose accents, watercolor-mineral syntax highlighting, and subtle zero-JS animated silk wallpapers.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Preview how Atelier Rose pairs dusty rose accents with porcelain surfaces",
     "Tune the wallpaper animation speed or contrast intensity in Atelier Rose",
-    "Create a companion dark velvet-rose variant of Atelier Rose"
+    "Adjust the opacity of falling petals crossing the chat column in dark mode"
   ]
 }

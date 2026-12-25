@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000" preserveAspectRatio="none">
+  <defs>
+    <style>
+      .glint-left {
+        animation: slideDown 24s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+        will-change: transform, opacity;
+      }
+      .glint-right {
+        animation: slideUp 29s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite -10s;
+        will-change: transform, opacity;
+      }
+      .rail-breath {
+        animation: railPulse 16s ease-in-out infinite alternate;
+      }
+
+      @keyframes slideDown {
+        0%   { transform: translateY(-220px); opacity: 0; }
+        16%  { opacity: 0.72; }
+        50%  { opacity: 0.48; }
+        84%  { opacity: 0.64; }
+        100% { transform: translateY(1080px); opacity: 0; }
+      }
+      @keyframes slideUp {
+        0%   { transform: translateY(1080px); opacity: 0; }
+        16%  { opacity: 0.66; }
+        50%  { opacity: 0.42; }
+        84%  { opacity: 0.58; }
+        100% { transform: translateY(-220px); opacity: 0; }
+      }
+      @keyframes railPulse {
+        0%   { opacity: 0.66; }
+        100% { opacity: 1; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .glint-left, .glint-right, .rail-breath {
+          animation: none !important;
+        }
+        .glint-left, .glint-right {
+          opacity: 0;
+        }
+        .rail-breath {
+          opacity: 0.85;
+        }
+      }
+    </style>
+
+    <!-- Symmetrical Seamless Velvet-Rose Halo Centered on Each Rail (no hard band edge) -->
+    <linearGradient id="darkHaloSym" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C95A80" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#C95A80" stop-opacity="0.020"/>
+      <stop offset="50%" stop-color="#D96B8F" stop-opacity="0.062"/>
+      <stop offset="75%" stop-color="#C95A80" stop-opacity="0.020"/>
+      <stop offset="100%" stop-color="#C95A80" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- userSpaceOnUse is REQUIRED so strictly vertical <line> primitives (bbox width=0) render in Chromium/Blink & rsvg -->
+    <linearGradient id="darkRailGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
+      <stop offset="0%" stop-color="#E284A6" stop-opacity="0"/>
+      <stop offset="6%" stop-color="#E284A6" stop-opacity="0.28"/>
+      <stop offset="22%" stop-color="#D96B8F" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#E8A9BF" stop-opacity="0.16"/>
+      <stop offset="78%" stop-color="#D96B8F" stop-opacity="0.22"/>
+      <stop offset="94%" stop-color="#E284A6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#E284A6" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Traveling Rose-Pearl Shimmer Streak (userSpaceOnUse in translated group local coords) -->
+    <linearGradient id="darkShimmerGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="190">
+      <stop offset="0%" stop-color="#F5E8ED" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#E2789C" stop-opacity="0.58"/>
+      <stop offset="50%" stop-color="#FFF0F5" stop-opacity="0.92"/>
+      <stop offset="70%" stop-color="#E2789C" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#F5E8ED" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Seamless Symmetrical Margin Velvet Halos (center reading zone is 100% transparent) -->
+  <rect x="0" y="0" width="48" height="1000" fill="url(#darkHaloSym)"/>
+  <rect x="852" y="0" width="48" height="1000" fill="url(#darkHaloSym)"/>
+
+  <!-- Razor-Sharp Editorial Margin Rails (constant 1px width at any column width) -->
+  <g class="rail-breath" fill="none">
+    <line x1="24" y1="0" x2="24" y2="1000" stroke="url(#darkRailGrad)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+    <line x1="876" y1="0" x2="876" y2="1000" stroke="url(#darkRailGrad)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+    <!-- Delicate Top & Bottom Folio Registration Ticks Anchored Directly to Rails -->
+    <line x1="24" y1="56" x2="34" y2="56" stroke="#E284A6" stroke-opacity="0.30" stroke-width="1" vector-effect="non-scaling-stroke"/>
+    <line x1="866" y1="56" x2="876" y2="56" stroke="#E284A6" stroke-opacity="0.30" stroke-width="1" vector-effect="non-scaling-stroke"/>
+    <line x1="24" y1="944" x2="34" y2="944" stroke="#E284A6" stroke-opacity="0.30" stroke-width="1" vector-effect="non-scaling-stroke"/>
+    <line x1="866" y1="944" x2="876" y2="944" stroke="#E284A6" stroke-opacity="0.30" stroke-width="1" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <!-- Centered Traveling Silk Shimmer Glints (constant crisp pixel width, never distorted) -->
+  <g class="glint-left">
+    <line x1="24" y1="0" x2="24" y2="190" stroke="url(#darkShimmerGrad)" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+  </g>
+  <g class="glint-right">
+    <line x1="876" y1="0" x2="876" y2="190" stroke="url(#darkShimmerGrad)" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+  </g>
+</svg>

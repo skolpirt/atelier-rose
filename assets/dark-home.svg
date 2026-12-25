@@ -1,0 +1,699 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .orb-a {
+        animation: driftA 23s ease-in-out infinite alternate;
+        will-change: transform, opacity;
+      }
+      .orb-b {
+        animation: driftB 29s ease-in-out infinite alternate;
+        will-change: transform, opacity;
+      }
+      .orb-c {
+        animation: driftC 19s ease-in-out infinite alternate;
+        will-change: transform, opacity;
+      }
+      .orb-d {
+        animation: driftD 31s ease-in-out infinite alternate;
+        will-change: transform, opacity;
+      }
+      .silk-1 {
+        animation: silkFloat1 22s ease-in-out infinite alternate;
+        will-change: transform;
+      }
+      .silk-2 {
+        animation: silkFloat2 27s ease-in-out infinite alternate;
+        will-change: transform;
+      }
+      .silk-3 {
+        animation: silkFloat3 24s ease-in-out infinite alternate;
+        will-change: transform;
+      }
+      .silk-4 {
+        animation: silkFloat4 30s ease-in-out infinite alternate;
+        will-change: transform;
+      }
+      .orbit-slow {
+        animation: slowSpin 120s linear infinite;
+        will-change: transform;
+      }
+      .orbit-rev {
+        animation: slowSpinRev 156s linear infinite;
+        will-change: transform;
+      }
+      .arc-glint {
+        animation: glintDash 22s linear infinite;
+      }
+      .arc-glint-b {
+        animation: glintDashB 30s linear infinite;
+      }
+      .petal-1-f { animation: pfP140 56s linear infinite -4s; will-change: transform; opacity: 0.92; }
+      .petal-1-s { animation: ps138r34 14.0s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -2.0s; will-change: transform; }
+      .petal-1-b { animation: pb22s72 7.0s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -2.0s; will-change: transform; }
+      .petal-2-f { animation: pfN160 64s linear infinite -38s; will-change: transform; opacity: 0.90; }
+      .petal-2-s { animation: ps146r36 16.0s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -6.5s; will-change: transform; }
+      .petal-2-b { animation: pb24s70 8.0s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -6.5s; will-change: transform; }
+      .petal-3-f { animation: pfP190 58s linear infinite -46s; will-change: transform; opacity: 0.90; }
+      .petal-3-s { animation: ps128r32 13.0s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -4.2s; will-change: transform; }
+      .petal-3-b { animation: pb20s74 6.5s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -4.2s; will-change: transform; }
+      .petal-4-f { animation: pfN180 68s linear infinite -42s; will-change: transform; opacity: 0.88; }
+      .petal-4-s { animation: ps154r38 17.0s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -9.0s; will-change: transform; }
+      .petal-4-b { animation: pb26s68 8.5s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -9.0s; will-change: transform; }
+      .petal-5-f { animation: pfP110 60s linear infinite -34s; will-change: transform; opacity: 0.88; }
+      .petal-5-s { animation: ps132r30 15.0s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -1.8s; will-change: transform; }
+      .petal-5-b { animation: pb21s74 7.5s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -1.8s; will-change: transform; }
+      .petal-6-f { animation: pfN140 72s linear infinite -49s; will-change: transform; opacity: 0.90; }
+      .petal-6-s { animation: ps142r35 18.0s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -7.4s; will-change: transform; }
+      .petal-6-b { animation: pb25s70 9.0s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -7.4s; will-change: transform; }
+      .petal-7-f { animation: pfP170 52s linear infinite -31s; will-change: transform; opacity: 0.86; }
+      .petal-7-s { animation: ps152r40 12.6s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -3.6s; will-change: transform; }
+      .petal-7-b { animation: pb22s68 6.3s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -3.6s; will-change: transform; }
+      .petal-8-f { animation: pfN120 64s linear infinite -52s; will-change: transform; opacity: 0.86; }
+      .petal-8-s { animation: ps124r28 15.4s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -8.2s; will-change: transform; }
+      .petal-8-b { animation: pb19s76 7.7s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -8.2s; will-change: transform; }
+      .petal-9-f { animation: pfP220 56s linear infinite -11s; will-change: transform; opacity: 0.92; }
+      .petal-9-s { animation: ps140r34 14.4s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -5.1s; will-change: transform; }
+      .petal-9-b { animation: pb23s72 7.2s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -5.1s; will-change: transform; }
+      .petal-10-f { animation: pfN150 66s linear infinite -22s; will-change: transform; opacity: 0.88; }
+      .petal-10-s { animation: ps134r32 16.4s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -1.4s; will-change: transform; }
+      .petal-10-b { animation: pb22s72 8.2s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -1.4s; will-change: transform; }
+      .petal-11-f { animation: pfP90 54s linear infinite -38s; will-change: transform; opacity: 0.86; }
+      .petal-11-s { animation: ps148r36 13.6s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -6.8s; will-change: transform; }
+      .petal-11-b { animation: pb21s70 6.8s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -6.8s; will-change: transform; }
+      .petal-12-f { animation: pfN200 62s linear infinite -44s; will-change: transform; opacity: 0.90; }
+      .petal-12-s { animation: ps126r30 15.8s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -4.9s; will-change: transform; }
+      .petal-12-b { animation: pb20s75 7.9s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -4.9s; will-change: transform; }
+      .petal-13-f { animation: pfP160 58s linear infinite -18s; will-change: transform; opacity: 0.88; }
+      .petal-13-s { animation: ps144r36 14.8s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -10.2s; will-change: transform; }
+      .petal-13-b { animation: pb24s70 7.4s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -10.2s; will-change: transform; }
+      .petal-14-f { animation: pfN130 70s linear infinite -28s; will-change: transform; opacity: 0.88; }
+      .petal-14-s { animation: ps130r32 17.2s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -3.2s; will-change: transform; }
+      .petal-14-b { animation: pb23s74 8.6s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -3.2s; will-change: transform; }
+      .petal-15-f { animation: pfP180 62s linear infinite -24s; will-change: transform; opacity: 0.88; }
+      .petal-15-s { animation: ps136r34 15.2s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -7.9s; will-change: transform; }
+      .petal-15-b { animation: pb22s72 7.6s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -7.9s; will-change: transform; }
+      .petal-16-f { animation: pfN110 54s linear infinite -7s; will-change: transform; opacity: 0.86; }
+      .petal-16-s { animation: ps156r42 12.8s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -2.5s; will-change: transform; }
+      .petal-16-b { animation: pb24s66 6.4s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -2.5s; will-change: transform; }
+      .petal-17-f { animation: pfP130 74s linear infinite -56s; will-change: transform; opacity: 0.90; }
+      .petal-17-s { animation: ps140r34 18.4s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -8.8s; will-change: transform; }
+      .petal-17-b { animation: pb25s70 9.2s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -8.8s; will-change: transform; }
+      .petal-18-f { animation: pfN170 58s linear infinite -33s; will-change: transform; opacity: 0.88; }
+      .petal-18-s { animation: ps128r30 14.2s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -5.6s; will-change: transform; }
+      .petal-18-b { animation: pb20s74 7.1s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -5.6s; will-change: transform; }
+      .petal-19-f { animation: pfP240 68s linear infinite -9s; will-change: transform; opacity: 0.90; }
+      .petal-19-s { animation: ps164r46 11.4s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -1.2s; will-change: transform; }
+      .petal-19-b { animation: pb22s62 5.7s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -1.2s; will-change: transform; }
+      .petal-20-f { animation: pfN220 76s linear infinite -42s; will-change: transform; opacity: 0.88; }
+      .petal-20-s { animation: ps172r48 12.4s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -5.4s; will-change: transform; }
+      .petal-20-b { animation: pb24s60 6.2s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -5.4s; will-change: transform; }
+      .petal-21-f { animation: pfP160 64s linear infinite -24s; will-change: transform; opacity: 0.86; }
+      .petal-21-s { animation: ps156r44 10.8s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -3.8s; will-change: transform; }
+      .petal-21-b { animation: pb21s64 5.4s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -3.8s; will-change: transform; }
+      .petal-22-f { animation: pfN190 80s linear infinite -58s; will-change: transform; opacity: 0.90; }
+      .petal-22-s { animation: ps168r50 13.0s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -7.2s; will-change: transform; }
+      .petal-22-b { animation: pb24s60 6.5s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -7.2s; will-change: transform; }
+      .petal-23-f { animation: pfP210 72s linear infinite -16s; will-change: transform; opacity: 0.86; }
+      .petal-23-s { animation: ps160r46 11.8s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -2.9s; will-change: transform; }
+      .petal-23-b { animation: pb22s62 5.9s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -2.9s; will-change: transform; }
+      .petal-24-f { animation: pfN150 66s linear infinite -48s; will-change: transform; opacity: 0.88; }
+      .petal-24-s { animation: ps152r42 11.2s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -6.1s; will-change: transform; }
+      .petal-24-b { animation: pb20s64 5.6s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -6.1s; will-change: transform; }
+      .petal-25-f { animation: pfP180 78s linear infinite -35s; will-change: transform; opacity: 0.86; }
+      .petal-25-s { animation: ps174r48 12.8s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -8.6s; will-change: transform; }
+      .petal-25-b { animation: pb25s60 6.4s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -8.6s; will-change: transform; }
+      .petal-26-f { animation: pfN240 62s linear infinite -14s; will-change: transform; opacity: 0.90; }
+      .petal-26-s { animation: ps158r44 10.6s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -4.4s; will-change: transform; }
+      .petal-26-b { animation: pb21s64 5.3s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -4.4s; will-change: transform; }
+      .petal-27-f { animation: pfP140 82s linear infinite -64s; will-change: transform; opacity: 0.84; }
+      .petal-27-s { animation: ps166r46 13.4s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -9.8s; will-change: transform; }
+      .petal-27-b { animation: pb24s62 6.7s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -9.8s; will-change: transform; }
+      .petal-28-f { animation: pfN170 70s linear infinite -51s; will-change: transform; opacity: 0.88; }
+      .petal-28-s { animation: ps162r48 11.6s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -1.7s; will-change: transform; }
+      .petal-28-b { animation: pb22s62 5.8s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -1.7s; will-change: transform; }
+      .petal-29-f { animation: pfP200 74s linear infinite -29s; will-change: transform; opacity: 0.86; }
+      .petal-29-s { animation: ps154r42 12.2s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -5.9s; will-change: transform; }
+      .petal-29-b { animation: pb20s64 6.1s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -5.9s; will-change: transform; }
+      .petal-30-f { animation: pfN210 60s linear infinite -6s; will-change: transform; opacity: 0.90; }
+      .petal-30-s { animation: ps170r48 10.4s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -3.1s; will-change: transform; }
+      .petal-30-b { animation: pb23s60 5.2s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -3.1s; will-change: transform; }
+      .petal-31-f { animation: pfP120 76s linear infinite -62s; will-change: transform; opacity: 0.84; }
+      .petal-31-s { animation: ps160r44 12.6s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -7.6s; will-change: transform; }
+      .petal-31-b { animation: pb22s62 6.3s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -7.6s; will-change: transform; }
+      .petal-32-f { animation: pfN140 68s linear infinite -39s; will-change: transform; opacity: 0.86; }
+      .petal-32-s { animation: ps164r46 11.0s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -4.7s; will-change: transform; }
+      .petal-32-b { animation: pb22s62 5.5s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate -4.7s; will-change: transform; }
+      .mote-a { animation: twinkle 8.5s ease-in-out infinite; }
+      .mote-b { animation: twinkle 11.3s ease-in-out infinite -3.2s; }
+      .mote-c { animation: twinkle 9.7s ease-in-out infinite -6.1s; }
+      .mote-d { animation: twinkle 13.1s ease-in-out infinite -1.8s; }
+      .mote-e { animation: twinkle 7.9s ease-in-out infinite -4.5s; }
+      .mote-f { animation: twinkle 10.6s ease-in-out infinite -8.0s; }
+
+      @keyframes driftA {
+        0%   { transform: translate(-28px, -10px) scale(1); opacity: 0.88; }
+        50%  { transform: translate(18px, 16px) scale(1.07); opacity: 1; }
+        100% { transform: translate(42px, -8px) scale(0.96); opacity: 0.82; }
+      }
+      @keyframes driftB {
+        0%   { transform: translate(34px, -14px) scale(1.02); opacity: 0.84; }
+        50%  { transform: translate(-22px, 20px) scale(0.94); opacity: 1; }
+        100% { transform: translate(-46px, 4px) scale(1.06); opacity: 0.78; }
+      }
+      @keyframes driftC {
+        0%   { transform: translate(0px, -12px) scale(0.96); opacity: 0.82; }
+        50%  { transform: translate(16px, 10px) scale(1.08); opacity: 0.96; }
+        100% { transform: translate(-18px, 18px) scale(1.0); opacity: 0.78; }
+      }
+      @keyframes driftD {
+        0%   { transform: translate(-20px, 14px) scale(1.04); opacity: 0.74; }
+        100% { transform: translate(30px, -16px) scale(0.92); opacity: 0.94; }
+      }
+      @keyframes silkFloat1 {
+        0%   { transform: translateY(0px) translateX(-14px); }
+        50%  { transform: translateY(-16px) translateX(10px); }
+        100% { transform: translateY(12px) translateX(24px); }
+      }
+      @keyframes silkFloat2 {
+        0%   { transform: translateY(10px) translateX(16px); }
+        50%  { transform: translateY(-14px) translateX(-12px); }
+        100% { transform: translateY(8px) translateX(-22px); }
+      }
+      @keyframes silkFloat3 {
+        0%   { transform: translateY(-6px) translateX(-10px); }
+        50%  { transform: translateY(18px) translateX(14px); }
+        100% { transform: translateY(-10px) translateX(6px); }
+      }
+      @keyframes silkFloat4 {
+        0%   { transform: translateY(-8px) translateX(12px); }
+        50%  { transform: translateY(12px) translateX(-10px); }
+        100% { transform: translateY(-4px) translateX(-18px); }
+      }
+      @keyframes slowSpin {
+        0%   { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes slowSpinRev {
+        0%   { transform: rotate(360deg); }
+        100% { transform: rotate(0deg); }
+      }
+      /* pathLength="1000" guarantees exact seamless loop wrapping */
+      @keyframes glintDash {
+        0%   { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: -1000; }
+      }
+      @keyframes glintDashB {
+        0%   { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 1000; }
+      }
+      /* Coupled harmonic pendulum physics: zero bounce! Smooth easeInOutSine deceleration (dx/dt = 0) at every turning point */
+      @keyframes pfP140 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(140px, 1110px); } }
+      @keyframes pfN160 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(-160px, 1110px); } }
+      @keyframes pfP190 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(190px, 1110px); } }
+      @keyframes pfN180 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(-180px, 1110px); } }
+      @keyframes pfP110 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(110px, 1110px); } }
+      @keyframes pfN140 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(-140px, 1110px); } }
+      @keyframes pfP170 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(170px, 1110px); } }
+      @keyframes pfN120 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(-120px, 1110px); } }
+      @keyframes pfP220 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(220px, 1110px); } }
+      @keyframes pfN150 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(-150px, 1110px); } }
+      @keyframes pfP90 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(90px, 1110px); } }
+      @keyframes pfN200 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(-200px, 1110px); } }
+      @keyframes pfP160 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(160px, 1110px); } }
+      @keyframes pfN130 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(-130px, 1110px); } }
+      @keyframes pfP180 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(180px, 1110px); } }
+      @keyframes pfN110 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(-110px, 1110px); } }
+      @keyframes pfP130 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(130px, 1110px); } }
+      @keyframes pfN170 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(-170px, 1110px); } }
+      @keyframes pfP240 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(240px, 1110px); } }
+      @keyframes pfN220 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(-220px, 1110px); } }
+      @keyframes pfN190 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(-190px, 1110px); } }
+      @keyframes pfP210 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(210px, 1110px); } }
+      @keyframes pfN240 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(-240px, 1110px); } }
+      @keyframes pfP200 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(200px, 1110px); } }
+      @keyframes pfN210 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(-210px, 1110px); } }
+      @keyframes pfP120 { 0% { transform: translate(0px, -130px); } 100% { transform: translate(120px, 1110px); } }
+      @keyframes ps138r34 { 0% { transform: translateX(-138px) rotate(-34deg); } 100% { transform: translateX(138px) rotate(34deg); } }
+      @keyframes ps146r36 { 0% { transform: translateX(-146px) rotate(-36deg); } 100% { transform: translateX(146px) rotate(36deg); } }
+      @keyframes ps128r32 { 0% { transform: translateX(-128px) rotate(-32deg); } 100% { transform: translateX(128px) rotate(32deg); } }
+      @keyframes ps154r38 { 0% { transform: translateX(-154px) rotate(-38deg); } 100% { transform: translateX(154px) rotate(38deg); } }
+      @keyframes ps132r30 { 0% { transform: translateX(-132px) rotate(-30deg); } 100% { transform: translateX(132px) rotate(30deg); } }
+      @keyframes ps142r35 { 0% { transform: translateX(-142px) rotate(-35deg); } 100% { transform: translateX(142px) rotate(35deg); } }
+      @keyframes ps152r40 { 0% { transform: translateX(-152px) rotate(-40deg); } 100% { transform: translateX(152px) rotate(40deg); } }
+      @keyframes ps124r28 { 0% { transform: translateX(-124px) rotate(-28deg); } 100% { transform: translateX(124px) rotate(28deg); } }
+      @keyframes ps140r34 { 0% { transform: translateX(-140px) rotate(-34deg); } 100% { transform: translateX(140px) rotate(34deg); } }
+      @keyframes ps134r32 { 0% { transform: translateX(-134px) rotate(-32deg); } 100% { transform: translateX(134px) rotate(32deg); } }
+      @keyframes ps148r36 { 0% { transform: translateX(-148px) rotate(-36deg); } 100% { transform: translateX(148px) rotate(36deg); } }
+      @keyframes ps126r30 { 0% { transform: translateX(-126px) rotate(-30deg); } 100% { transform: translateX(126px) rotate(30deg); } }
+      @keyframes ps144r36 { 0% { transform: translateX(-144px) rotate(-36deg); } 100% { transform: translateX(144px) rotate(36deg); } }
+      @keyframes ps130r32 { 0% { transform: translateX(-130px) rotate(-32deg); } 100% { transform: translateX(130px) rotate(32deg); } }
+      @keyframes ps136r34 { 0% { transform: translateX(-136px) rotate(-34deg); } 100% { transform: translateX(136px) rotate(34deg); } }
+      @keyframes ps156r42 { 0% { transform: translateX(-156px) rotate(-42deg); } 100% { transform: translateX(156px) rotate(42deg); } }
+      @keyframes ps128r30 { 0% { transform: translateX(-128px) rotate(-30deg); } 100% { transform: translateX(128px) rotate(30deg); } }
+      @keyframes ps164r46 { 0% { transform: translateX(-164px) rotate(-46deg); } 100% { transform: translateX(164px) rotate(46deg); } }
+      @keyframes ps172r48 { 0% { transform: translateX(-172px) rotate(-48deg); } 100% { transform: translateX(172px) rotate(48deg); } }
+      @keyframes ps156r44 { 0% { transform: translateX(-156px) rotate(-44deg); } 100% { transform: translateX(156px) rotate(44deg); } }
+      @keyframes ps168r50 { 0% { transform: translateX(-168px) rotate(-50deg); } 100% { transform: translateX(168px) rotate(50deg); } }
+      @keyframes ps160r46 { 0% { transform: translateX(-160px) rotate(-46deg); } 100% { transform: translateX(160px) rotate(46deg); } }
+      @keyframes ps152r42 { 0% { transform: translateX(-152px) rotate(-42deg); } 100% { transform: translateX(152px) rotate(42deg); } }
+      @keyframes ps174r48 { 0% { transform: translateX(-174px) rotate(-48deg); } 100% { transform: translateX(174px) rotate(48deg); } }
+      @keyframes ps158r44 { 0% { transform: translateX(-158px) rotate(-44deg); } 100% { transform: translateX(158px) rotate(44deg); } }
+      @keyframes ps166r46 { 0% { transform: translateX(-166px) rotate(-46deg); } 100% { transform: translateX(166px) rotate(46deg); } }
+      @keyframes ps162r48 { 0% { transform: translateX(-162px) rotate(-48deg); } 100% { transform: translateX(162px) rotate(48deg); } }
+      @keyframes ps154r42 { 0% { transform: translateX(-154px) rotate(-42deg); } 100% { transform: translateX(154px) rotate(42deg); } }
+      @keyframes ps170r48 { 0% { transform: translateX(-170px) rotate(-48deg); } 100% { transform: translateX(170px) rotate(48deg); } }
+      @keyframes ps160r44 { 0% { transform: translateX(-160px) rotate(-44deg); } 100% { transform: translateX(160px) rotate(44deg); } }
+      @keyframes pb22s72 { 0% { transform: translateY(-22px) scaleX(0.72); } 100% { transform: translateY(22px) scaleX(1); } }
+      @keyframes pb24s70 { 0% { transform: translateY(-24px) scaleX(0.7); } 100% { transform: translateY(24px) scaleX(1); } }
+      @keyframes pb20s74 { 0% { transform: translateY(-20px) scaleX(0.74); } 100% { transform: translateY(20px) scaleX(1); } }
+      @keyframes pb26s68 { 0% { transform: translateY(-26px) scaleX(0.68); } 100% { transform: translateY(26px) scaleX(1); } }
+      @keyframes pb21s74 { 0% { transform: translateY(-21px) scaleX(0.74); } 100% { transform: translateY(21px) scaleX(1); } }
+      @keyframes pb25s70 { 0% { transform: translateY(-25px) scaleX(0.7); } 100% { transform: translateY(25px) scaleX(1); } }
+      @keyframes pb22s68 { 0% { transform: translateY(-22px) scaleX(0.68); } 100% { transform: translateY(22px) scaleX(1); } }
+      @keyframes pb19s76 { 0% { transform: translateY(-19px) scaleX(0.76); } 100% { transform: translateY(19px) scaleX(1); } }
+      @keyframes pb23s72 { 0% { transform: translateY(-23px) scaleX(0.72); } 100% { transform: translateY(23px) scaleX(1); } }
+      @keyframes pb21s70 { 0% { transform: translateY(-21px) scaleX(0.7); } 100% { transform: translateY(21px) scaleX(1); } }
+      @keyframes pb20s75 { 0% { transform: translateY(-20px) scaleX(0.75); } 100% { transform: translateY(20px) scaleX(1); } }
+      @keyframes pb23s74 { 0% { transform: translateY(-23px) scaleX(0.74); } 100% { transform: translateY(23px) scaleX(1); } }
+      @keyframes pb24s66 { 0% { transform: translateY(-24px) scaleX(0.66); } 100% { transform: translateY(24px) scaleX(1); } }
+      @keyframes pb22s62 { 0% { transform: translateY(-22px) scaleX(0.62); } 100% { transform: translateY(22px) scaleX(1); } }
+      @keyframes pb24s60 { 0% { transform: translateY(-24px) scaleX(0.6); } 100% { transform: translateY(24px) scaleX(1); } }
+      @keyframes pb21s64 { 0% { transform: translateY(-21px) scaleX(0.64); } 100% { transform: translateY(21px) scaleX(1); } }
+      @keyframes pb20s64 { 0% { transform: translateY(-20px) scaleX(0.64); } 100% { transform: translateY(20px) scaleX(1); } }
+      @keyframes pb25s60 { 0% { transform: translateY(-25px) scaleX(0.6); } 100% { transform: translateY(25px) scaleX(1); } }
+      @keyframes pb24s62 { 0% { transform: translateY(-24px) scaleX(0.62); } 100% { transform: translateY(24px) scaleX(1); } }
+      @keyframes pb23s60 { 0% { transform: translateY(-23px) scaleX(0.6); } 100% { transform: translateY(23px) scaleX(1); } }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.16; transform: scale(0.76); }
+        45%      { opacity: 0.88; transform: scale(1.18); }
+        68%      { opacity: 0.44; transform: scale(0.95); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .orb-a, .orb-b, .orb-c, .orb-d,
+        .silk-1, .silk-2, .silk-3, .silk-4,
+        .orbit-slow, .orbit-rev,
+        .arc-glint, .arc-glint-b,
+        .petal-1-f, .petal-1-s, .petal-1-b, .petal-2-f, .petal-2-s, .petal-2-b, .petal-3-f, .petal-3-s, .petal-3-b, .petal-4-f, .petal-4-s, .petal-4-b, .petal-5-f, .petal-5-s, .petal-5-b, .petal-6-f, .petal-6-s, .petal-6-b, .petal-7-f, .petal-7-s, .petal-7-b, .petal-8-f, .petal-8-s, .petal-8-b, .petal-9-f, .petal-9-s, .petal-9-b, .petal-10-f, .petal-10-s, .petal-10-b, .petal-11-f, .petal-11-s, .petal-11-b, .petal-12-f, .petal-12-s, .petal-12-b, .petal-13-f, .petal-13-s, .petal-13-b, .petal-14-f, .petal-14-s, .petal-14-b, .petal-15-f, .petal-15-s, .petal-15-b, .petal-16-f, .petal-16-s, .petal-16-b, .petal-17-f, .petal-17-s, .petal-17-b, .petal-18-f, .petal-18-s, .petal-18-b, .petal-19-f, .petal-19-s, .petal-19-b, .petal-20-f, .petal-20-s, .petal-20-b, .petal-21-f, .petal-21-s, .petal-21-b, .petal-22-f, .petal-22-s, .petal-22-b, .petal-23-f, .petal-23-s, .petal-23-b, .petal-24-f, .petal-24-s, .petal-24-b, .petal-25-f, .petal-25-s, .petal-25-b, .petal-26-f, .petal-26-s, .petal-26-b, .petal-27-f, .petal-27-s, .petal-27-b, .petal-28-f, .petal-28-s, .petal-28-b, .petal-29-f, .petal-29-s, .petal-29-b, .petal-30-f, .petal-30-s, .petal-30-b, .petal-31-f, .petal-31-s, .petal-31-b, .petal-32-f, .petal-32-s, .petal-32-b,
+        .mote-a, .mote-b, .mote-c, .mote-d, .mote-e, .mote-f {
+          animation: none !important;
+        }
+        .arc-glint, .arc-glint-b {
+          opacity: 0.30;
+        }
+        .petal-1-f { transform: translateY(156px) rotate(-24deg); opacity: 0.84; }
+        .petal-2-f { transform: translateY(144px) rotate(34deg); opacity: 0.84; }
+        .petal-3-f { transform: translateY(112px) rotate(12deg); opacity: 0.84; }
+        .petal-4-f { transform: translateY(242px) rotate(-38deg); opacity: 0.84; }
+        .petal-5-f { transform: translateY(288px) rotate(26deg); opacity: 0.84; }
+        .petal-6-f { transform: translateY(274px) rotate(-18deg); opacity: 0.84; }
+        .petal-7-f { transform: translateY(318px) rotate(44deg); opacity: 0.84; }
+        .petal-8-f { transform: translateY(108px) rotate(-28deg); opacity: 0.84; }
+        .petal-9-f { transform: translateY(162px) rotate(18deg); opacity: 0.84; }
+        .petal-10-f { transform: translateY(224px) rotate(-42deg); opacity: 0.84; }
+        .petal-11-f { transform: translateY(176px) rotate(32deg); opacity: 0.84; }
+        .petal-12-f { transform: translateY(138px) rotate(-16deg); opacity: 0.84; }
+        .petal-13-f { transform: translateY(128px) rotate(22deg); opacity: 0.84; }
+        .petal-14-f { transform: translateY(152px) rotate(-30deg); opacity: 0.84; }
+        .petal-15-f { transform: translateY(368px) rotate(-14deg); opacity: 0.84; }
+        .petal-16-f { transform: translateY(396px) rotate(40deg); opacity: 0.84; }
+        .petal-17-f { transform: translateY(346px) rotate(-26deg); opacity: 0.84; }
+        .petal-18-f { transform: translateY(388px) rotate(18deg); opacity: 0.84; }
+        .petal-19-f { transform: translateY(96px) rotate(28deg); opacity: 0.84; }
+        .petal-20-f { transform: translateY(212px) rotate(-36deg); opacity: 0.84; }
+        .petal-21-f { transform: translateY(310px) rotate(46deg); opacity: 0.84; }
+        .petal-22-f { transform: translateY(148px) rotate(-22deg); opacity: 0.84; }
+        .petal-23-f { transform: translateY(264px) rotate(16deg); opacity: 0.84; }
+        .petal-24-f { transform: translateY(352px) rotate(-44deg); opacity: 0.84; }
+        .petal-25-f { transform: translateY(188px) rotate(38deg); opacity: 0.84; }
+        .petal-26-f { transform: translateY(428px) rotate(-18deg); opacity: 0.84; }
+        .petal-27-f { transform: translateY(118px) rotate(52deg); opacity: 0.84; }
+        .petal-28-f { transform: translateY(294px) rotate(-32deg); opacity: 0.84; }
+        .petal-29-f { transform: translateY(408px) rotate(24deg); opacity: 0.84; }
+        .petal-30-f { transform: translateY(236px) rotate(-14deg); opacity: 0.84; }
+        .petal-31-f { transform: translateY(336px) rotate(42deg); opacity: 0.84; }
+        .petal-32-f { transform: translateY(168px) rotate(-28deg); opacity: 0.84; }
+        .mote-a, .mote-b, .mote-c, .mote-d, .mote-e, .mote-f {
+          opacity: 0.56;
+        }
+      }
+    </style>
+
+    <!-- Velvet Plum-Obsidian Base Gradient (tuned for Antigravity's vertical Home fade mask) -->
+    <linearGradient id="darkBaseSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#281421"/>
+      <stop offset="22%" stop-color="#20111B"/>
+      <stop offset="52%" stop-color="#180E15"/>
+      <stop offset="82%" stop-color="#140E12"/>
+      <stop offset="100%" stop-color="#140E12"/>
+    </linearGradient>
+
+    <!-- Soft Multi-Stop Candlelit Aurora Washes (zero blur filter cost) -->
+    <radialGradient id="darkWashLeft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A83A63" stop-opacity="0.48"/>
+      <stop offset="28%" stop-color="#7B294B" stop-opacity="0.30"/>
+      <stop offset="58%" stop-color="#4A1B31" stop-opacity="0.14"/>
+      <stop offset="84%" stop-color="#26111D" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#140E12" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="darkWashRight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B0555E" stop-opacity="0.40"/>
+      <stop offset="30%" stop-color="#7A3642" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#471F28" stop-opacity="0.10"/>
+      <stop offset="84%" stop-color="#241118" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#140E12" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="darkWashCrown" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E8A2BC" stop-opacity="0.28"/>
+      <stop offset="30%" stop-color="#B05276" stop-opacity="0.20"/>
+      <stop offset="60%" stop-color="#6B2B47" stop-opacity="0.10"/>
+      <stop offset="86%" stop-color="#2D1522" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#140E12" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="darkWashMauve" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7E427A" stop-opacity="0.38"/>
+      <stop offset="36%" stop-color="#522A54" stop-opacity="0.20"/>
+      <stop offset="70%" stop-color="#2E1730" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#140E12" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Nocturnal Velvet-Organza Silk Ribbon Gradients -->
+    <linearGradient id="darkSilkFill1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7D294A" stop-opacity="0.04"/>
+      <stop offset="22%" stop-color="#B8456E" stop-opacity="0.30"/>
+      <stop offset="50%" stop-color="#DF7C9E" stop-opacity="0.28"/>
+      <stop offset="78%" stop-color="#A83D65" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#7D294A" stop-opacity="0.04"/>
+    </linearGradient>
+
+    <linearGradient id="darkSilkFill2" x1="0%" y1="0%" x2="100%" y2="10%">
+      <stop offset="0%" stop-color="#6E2845" stop-opacity="0.03"/>
+      <stop offset="28%" stop-color="#A44064" stop-opacity="0.24"/>
+      <stop offset="54%" stop-color="#F2B8CC" stop-opacity="0.22"/>
+      <stop offset="82%" stop-color="#BA636A" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6A313C" stop-opacity="0.03"/>
+    </linearGradient>
+
+    <linearGradient id="darkSilkFill3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6C335E" stop-opacity="0.03"/>
+      <stop offset="32%" stop-color="#9A3D61" stop-opacity="0.22"/>
+      <stop offset="62%" stop-color="#D47496" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#78304F" stop-opacity="0.03"/>
+    </linearGradient>
+
+    <linearGradient id="darkSilkFill4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5DCE6" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#DC88A8" stop-opacity="0.14"/>
+      <stop offset="52%" stop-color="#FCE8F0" stop-opacity="0.22"/>
+      <stop offset="76%" stop-color="#D47B9C" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#F5DCE6" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="darkSilkRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D96B8F" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#F8DCE6" stop-opacity="0.58"/>
+      <stop offset="48%" stop-color="#D96B8F" stop-opacity="0.34"/>
+      <stop offset="76%" stop-color="#FCE6EE" stop-opacity="0.54"/>
+      <stop offset="100%" stop-color="#D96B8F" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="darkSilkRimSoft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C96488" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#D97E9E" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#F7DCE6" stop-opacity="0.46"/>
+      <stop offset="82%" stop-color="#CE7D90" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#C96488" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Atelier Compass Arc Gradients (champagne-rose gold on midnight plum) -->
+    <linearGradient id="darkArcStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E89CB7" stop-opacity="0.32"/>
+      <stop offset="45%" stop-color="#B86B86" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#E8B2A6" stop-opacity="0.32"/>
+    </linearGradient>
+
+    <linearGradient id="darkArcHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5E8ED" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#E27C9E" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#FFF2F6" stop-opacity="0.88"/>
+    </linearGradient>
+
+    <!-- Sculpted Velvet Rose Petal Gradients (deep ruby-velvet bases rising to moonlit blush tips) -->
+    <linearGradient id="darkPetalGradA" x1="25%" y1="100%" x2="75%" y2="0%">
+      <stop offset="0%" stop-color="#6E1838" stop-opacity="0.94"/>
+      <stop offset="32%" stop-color="#B03A64" stop-opacity="0.90"/>
+      <stop offset="72%" stop-color="#E07C9E" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#F8D2DF" stop-opacity="0.94"/>
+    </linearGradient>
+
+    <linearGradient id="darkPetalGradB" x1="15%" y1="100%" x2="85%" y2="0%">
+      <stop offset="0%" stop-color="#842548" stop-opacity="0.90"/>
+      <stop offset="38%" stop-color="#C8537B" stop-opacity="0.88"/>
+      <stop offset="78%" stop-color="#ED9DB8" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#FCE4EC" stop-opacity="0.94"/>
+    </linearGradient>
+
+    <linearGradient id="darkPetalGradPeach" x1="20%" y1="100%" x2="80%" y2="0%">
+      <stop offset="0%" stop-color="#8E2D40" stop-opacity="0.88"/>
+      <stop offset="40%" stop-color="#CC646E" stop-opacity="0.86"/>
+      <stop offset="80%" stop-color="#EEB0AE" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#FCE6E2" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <linearGradient id="darkPetalGradDeep" x1="22%" y1="100%" x2="78%" y2="0%">
+      <stop offset="0%" stop-color="#52102B" stop-opacity="0.94"/>
+      <stop offset="34%" stop-color="#942B52" stop-opacity="0.90"/>
+      <stop offset="74%" stop-color="#CF6389" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#F0BBD0" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <linearGradient id="darkPetalGradCream" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#FCE8EE" stop-opacity="0.94"/>
+      <stop offset="30%" stop-color="#EDB4C4" stop-opacity="0.90"/>
+      <stop offset="70%" stop-color="#CF6488" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#9A2D54" stop-opacity="0.94"/>
+    </linearGradient>
+
+    <linearGradient id="darkPetalGradBlush" x1="20%" y1="100%" x2="80%" y2="0%">
+      <stop offset="0%" stop-color="#9A365B" stop-opacity="0.86"/>
+      <stop offset="42%" stop-color="#D47498" stop-opacity="0.86"/>
+      <stop offset="82%" stop-color="#F2B8CD" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#FDE9F0" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <linearGradient id="darkPetalGradLip" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDECF2" stop-opacity="0.90"/>
+      <stop offset="50%" stop-color="#EE9DBB" stop-opacity="0.84"/>
+      <stop offset="100%" stop-color="#9E335A" stop-opacity="0.82"/>
+    </linearGradient>
+
+    <!-- Soft Warm-Pearl & Rose-Gold Bokeh Glow Gradients -->
+    <radialGradient id="darkBokehPearl" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF6F9" stop-opacity="0.94"/>
+      <stop offset="28%" stop-color="#F8CFDD" stop-opacity="0.56"/>
+      <stop offset="62%" stop-color="#D97296" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#D97296" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="darkBokehRose" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFEAF2" stop-opacity="0.90"/>
+      <stop offset="32%" stop-color="#DC779B" stop-opacity="0.48"/>
+      <stop offset="68%" stop-color="#A84266" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#A84266" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Seamless Velvet Plum Bottom Veil -->
+    <linearGradient id="darkBottomVeil" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#140E12" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#140E12" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#140E12" stop-opacity="1"/>
+    </linearGradient>
+
+    <!-- 10 Botanical Rose Petal Species Inspired by Real Petals -->
+    <g id="petalBroad">
+      <path d="M -5,19 C -10,13 -19,4 -21,-6 C -22,-15 -14,-21 -5,-22 C -1,-22 2,-20 6,-20 C 14,-20 22,-14 21,-4 C 20,6 10,14 5,19 C 2,21 -2,21 -5,19 Z"/>
+      <path d="M 0,18 L 0,-18 M -1,17 C -5,6 -9,-4 -12,-15 M 1,17 C 5,6 9,-4 12,-15 M -2,14 C -8,6 -14,-1 -17,-9 M 2,14 C 8,6 14,-1 17,-9" fill="none" stroke="#4D0E25" stroke-opacity="0.28" stroke-width="0.65" stroke-linecap="round"/>
+      <path d="M -3,16 C -6,5 -6,-6 -4,-16 M 3,16 C 6,5 6,-6 4,-16" fill="none" stroke="#FFF2F6" stroke-opacity="0.22" stroke-width="0.6" stroke-linecap="round"/>
+    </g>
+
+    <g id="petalCup3D">
+      <path d="M -8,17 C -16,13 -22,3 -21,-8 C -20,-15 -12,-17 -6,-21 C -1,-16 6,-19 14,-15 C 21,-11 22,0 18,9 C 14,15 4,19 -8,17 Z"/>
+      <path d="M -17,-3 C -10,-9 4,-10 15,-2 C 11,8 2,14 -8,11 C -13,9 -17,3 -17,-3 Z" fill="#460B22" fill-opacity="0.34"/>
+      <path d="M -19,-1 C -14,-10 -3,-15 8,-12 C 16,-9 20,-3 18,6 C 14,-1 5,-7 -6,-7 C -12,-7 -16,-4 -19,-1 Z" fill="url(#darkPetalGradLip)"/>
+      <path d="M -4,15 C -5,5 -5,-4 -4,-13 M 2,15 C 5,6 8,-2 9,-10 M -6,13 C -11,6 -14,1 -15,-5" fill="none" stroke="#FFF2F6" stroke-opacity="0.26" stroke-width="0.65" stroke-linecap="round"/>
+    </g>
+
+    <g id="petalFolded">
+      <path d="M -21,6 C -18,-7 -6,-17 7,-16 C 18,-15 24,-5 19,6 C 14,15 1,18 -11,14 C -17,12 -22,10 -21,6 Z"/>
+      <path d="M -19,5 C -8,-3 7,-6 19,0 C 14,10 2,15 -10,12 C -15,11 -18,8 -19,5 Z" fill="#420A20" fill-opacity="0.32"/>
+      <path d="M -20,5 C -12,-5 3,-11 18,-6 C 12,-2 0,1 -11,4 C -15,5 -18,6 -20,5 Z" fill="url(#darkPetalGradLip)"/>
+      <path d="M -14,2 C -6,-3 4,-5 14,-4" fill="none" stroke="#FFF2F6" stroke-opacity="0.38" stroke-width="0.8" stroke-linecap="round"/>
+    </g>
+
+    <g id="petalCrinkle">
+      <path d="M -7,18 C -13,14 -21,6 -22,-3 C -23,-10 -18,-14 -14,-16 C -10,-18 -8,-22 -2,-21 C 4,-20 6,-17 11,-18 C 17,-18 22,-11 20,-2 C 19,6 13,12 7,17 C 2,21 -3,21 -7,18 Z"/>
+      <path d="M 0,18 L -1,-18 M -1,16 C -7,6 -12,-3 -14,-13 M 2,16 C 7,6 12,-3 14,-12" fill="none" stroke="#4D0E25" stroke-opacity="0.28" stroke-width="0.65" stroke-linecap="round"/>
+      <path d="M -13,-14 C -8,-18 -3,-19 3,-17 M 8,-16 C 13,-16 17,-12 18,-7" fill="none" stroke="#FFF2F6" stroke-opacity="0.34" stroke-width="0.8" stroke-linecap="round"/>
+    </g>
+
+    <g id="petalSquareFan">
+      <path d="M -11,18 C -15,15 -19,8 -20,-4 C -20,-15 -16,-20 -7,-20 L 7,-20 C 16,-20 20,-14 20,-3 C 19,8 15,15 10,18 C 4,21 -5,21 -11,18 Z"/>
+      <path d="M -7,18 L -9,-17 M -2,19 L -3,-18 M 3,19 L 4,-18 M 8,18 L 10,-16" fill="none" stroke="#4D0E25" stroke-opacity="0.24" stroke-width="0.6" stroke-linecap="round"/>
+      <path d="M -14,10 C -15,1 -15,-8 -13,-15 M 14,10 C 15,1 15,-8 13,-15" fill="none" stroke="#FFF2F6" stroke-opacity="0.22" stroke-width="0.6" stroke-linecap="round"/>
+    </g>
+
+    <g id="petalSideCurl">
+      <path d="M -24,6 C -15,-9 3,-14 22,-4 C 15,4 0,11 -15,9 C -20,9 -23,8 -24,6 Z"/>
+      <path d="M -20,6 C -8,-2 7,-6 20,-3" fill="none" stroke="#FFF2F6" stroke-opacity="0.38" stroke-width="0.9" stroke-linecap="round"/>
+      <path d="M -16,7 C -5,6 7,2 16,-2" fill="none" stroke="#420A20" stroke-opacity="0.30" stroke-width="0.7" stroke-linecap="round"/>
+    </g>
+
+    <g id="petalTwist">
+      <path d="M -19,-10 C -11,-17 1,-13 5,-3 C 8,4 13,10 20,9 C 12,18 1,14 -3,5 C -7,-3 -13,-6 -19,-10 Z"/>
+      <path d="M -15,-9 C -5,-6 2,1 15,9" fill="none" stroke="#FFF2F6" stroke-opacity="0.30" stroke-width="0.8" stroke-linecap="round"/>
+      <path d="M -2,4 C 2,10 9,13 17,10 C 9,12 3,7 0,0 Z" fill="#420A20" fill-opacity="0.30"/>
+    </g>
+
+    <g id="petalMiniCup">
+      <path d="M -10,5 C -9,-3 -3,-9 5,-8 C 9,-7 11,-3 8,1 C 4,5 -2,2 -5,7 C -7,9 -10,8 -10,5 Z"/>
+      <path d="M -8,3 C -4,-3 2,-5 7,-2" fill="none" stroke="#FFF2F6" stroke-opacity="0.36" stroke-width="0.7" stroke-linecap="round"/>
+    </g>
+
+    <g id="petalMiniFlake">
+      <path d="M -9,2 C -8,-4 -2,-7 5,-5 C 10,-4 11,1 7,5 C 2,8 -5,7 -8,5 C -9,4 -9,3 -9,2 Z"/>
+      <path d="M -6,1 C -1,-2 4,-2 8,1" fill="none" stroke="#FFF2F6" stroke-opacity="0.30" stroke-width="0.65" stroke-linecap="round"/>
+    </g>
+
+    <g id="petalMiniOval">
+      <path d="M 0,9 C -5,6 -7,1 -6,-4 C -5,-8 -2,-10 0,-11 C 2,-10 5,-8 6,-4 C 7,1 5,6 0,9 Z"/>
+      <path d="M 0,7 L 0,-8" fill="none" stroke="#FFF2F6" stroke-opacity="0.28" stroke-width="0.6" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- 1. Velvet Plum-Obsidian Foundation -->
+  <rect width="1600" height="1000" fill="url(#darkBaseSky)"/>
+
+  <!-- 2. Breathing Candlelit Aurora Washes (Prime hero zone: y = 0..560) -->
+  <g transform="translate(340 185)">
+    <g class="orb-a">
+      <ellipse cx="0" cy="0" rx="600" ry="360" fill="url(#darkWashLeft)"/>
+    </g>
+  </g>
+  <g transform="translate(1260 205)">
+    <g class="orb-b">
+      <ellipse cx="0" cy="0" rx="600" ry="360" fill="url(#darkWashRight)"/>
+    </g>
+  </g>
+  <g transform="translate(1060 85)">
+    <g class="orb-d">
+      <ellipse cx="0" cy="0" rx="490" ry="280" fill="url(#darkWashMauve)"/>
+    </g>
+  </g>
+  <g transform="translate(800 175)">
+    <g class="orb-c">
+      <ellipse cx="0" cy="0" rx="540" ry="275" fill="url(#darkWashCrown)"/>
+    </g>
+  </g>
+
+  <!-- 3. Subtle Architectural Atelier Compass Arcs (seamless pathLength="1000" glints) -->
+  <g transform="translate(800 280)" fill="none">
+    <g class="orbit-slow">
+      <circle r="335" stroke="url(#darkArcStroke)" stroke-width="1.05"/>
+      <circle r="335" pathLength="1000" stroke="url(#darkArcHighlight)" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="95 405" class="arc-glint"/>
+      <!-- Cardinal Atelier Compass Ticks -->
+      <line x1="0" y1="-345" x2="0" y2="-325" stroke="#E89CB7" stroke-opacity="0.34" stroke-width="1"/>
+      <line x1="0" y1="325" x2="0" y2="345" stroke="#E89CB7" stroke-opacity="0.34" stroke-width="1"/>
+      <line x1="-345" y1="0" x2="-325" y2="0" stroke="#E89CB7" stroke-opacity="0.28" stroke-width="1"/>
+      <line x1="325" y1="0" x2="345" y2="0" stroke="#E89CB7" stroke-opacity="0.28" stroke-width="1"/>
+      <!-- Delicate Diagonal Diamond Finials -->
+      <polygon points="0,-338 3,-335 0,-332 -3,-335" fill="#F0B4C9" fill-opacity="0.34" transform="rotate(45)"/>
+      <polygon points="0,-338 3,-335 0,-332 -3,-335" fill="#F0B4C9" fill-opacity="0.34" transform="rotate(135)"/>
+      <polygon points="0,-338 3,-335 0,-332 -3,-335" fill="#F0B4C9" fill-opacity="0.34" transform="rotate(225)"/>
+      <polygon points="0,-338 3,-335 0,-332 -3,-335" fill="#F0B4C9" fill-opacity="0.34" transform="rotate(315)"/>
+    </g>
+    <g class="orbit-rev">
+      <circle r="448" stroke="#D98CA8" stroke-opacity="0.16" stroke-width="0.95"/>
+      <circle r="448" pathLength="1000" stroke="url(#darkArcHighlight)" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="110 390" class="arc-glint-b"/>
+    </g>
+    <circle r="228" stroke="#E29BB5" stroke-opacity="0.14" stroke-width="0.85"/>
+    <ellipse rx="560" ry="185" transform="rotate(-8)" stroke="#D98CA8" stroke-opacity="0.14" stroke-width="0.95"/>
+    <ellipse rx="615" ry="158" transform="rotate(6)" stroke="#C9889F" stroke-opacity="0.12" stroke-width="0.85"/>
+  </g>
+
+  <!-- 4. Layered Translucent Velvet-Organza Silk Ribbons -->
+  <g class="silk-1">
+    <path d="M -80,290 C 240,168 490,336 830,226 C 1140,128 1370,270 1680,178 L 1680,352 C 1360,418 1120,274 815,365 C 480,466 230,296 -80,408 Z" fill="url(#darkSilkFill1)"/>
+    <path d="M -80,290 C 240,168 490,336 830,226 C 1140,128 1370,270 1680,178" fill="none" stroke="url(#darkSilkRim)" stroke-width="1.45"/>
+  </g>
+
+  <g class="silk-2">
+    <path d="M -80,192 C 290,310 610,114 960,204 C 1270,284 1440,138 1680,214 L 1680,374 C 1430,314 1255,438 945,354 C 595,260 280,440 -80,326 Z" fill="url(#darkSilkFill2)"/>
+    <path d="M -80,192 C 290,310 610,114 960,204 C 1270,284 1440,138 1680,214" fill="none" stroke="url(#darkSilkRimSoft)" stroke-width="1.2"/>
+  </g>
+
+  <g class="silk-4">
+    <path d="M -80,118 C 310,208 620,68 990,148 C 1290,212 1465,86 1680,132 L 1680,212 C 1450,168 1275,280 975,216 C 605,138 295,274 -80,188 Z" fill="url(#darkSilkFill4)"/>
+    <path d="M -80,118 C 310,208 620,68 990,148 C 1290,212 1465,86 1680,132" fill="none" stroke="url(#darkSilkRimSoft)" stroke-width="0.9" opacity="0.72"/>
+  </g>
+
+  <g class="silk-3">
+    <path d="M -80,384 C 260,292 575,462 920,364 C 1230,276 1425,408 1680,310 L 1680,466 C 1420,536 1215,414 905,494 C 565,582 255,420 -80,502 Z" fill="url(#darkSilkFill3)"/>
+    <path d="M -80,384 C 260,292 575,462 920,364 C 1230,276 1425,408 1680,310" fill="none" stroke="url(#darkSilkRim)" stroke-width="1.0" opacity="0.78"/>
+  </g>
+
+  <!-- 5. Realistic Wide-Swaying Velvet Rose Petals (18 large/medium + 14 delicate mini petals, 10 botanical shapes) -->
+  <g transform="translate(245 0)"><g class="petal-1-f"><g class="petal-1-s"><g class="petal-1-b"><use href="#petalBroad" fill="url(#darkPetalGradCream)" transform="scale(1.18)"/></g></g></g></g>
+  <g transform="translate(1310 0)"><g class="petal-2-f"><g class="petal-2-s"><g class="petal-2-b"><use href="#petalCup3D" fill="url(#darkPetalGradA)" transform="scale(1.12)"/></g></g></g></g>
+  <g transform="translate(520 0)"><g class="petal-3-f"><g class="petal-3-s"><g class="petal-3-b"><use href="#petalCrinkle" fill="url(#darkPetalGradDeep)" transform="scale(1.14)"/></g></g></g></g>
+  <g transform="translate(1070 0)"><g class="petal-4-f"><g class="petal-4-s"><g class="petal-4-b"><use href="#petalFolded" fill="url(#darkPetalGradCream)" transform="scale(1.06)"/></g></g></g></g>
+  <g transform="translate(710 0)"><g class="petal-5-f"><g class="petal-5-s"><g class="petal-5-b"><use href="#petalSquareFan" fill="url(#darkPetalGradPeach)" transform="scale(1.04)"/></g></g></g></g>
+  <g transform="translate(1425 0)"><g class="petal-6-f"><g class="petal-6-s"><g class="petal-6-b"><use href="#petalSideCurl" fill="url(#darkPetalGradDeep)" transform="scale(1.12)"/></g></g></g></g>
+  <g transform="translate(168 0)"><g class="petal-7-f"><g class="petal-7-s"><g class="petal-7-b"><use href="#petalTwist" fill="url(#darkPetalGradPeach)" transform="scale(1.10)"/></g></g></g></g>
+  <g transform="translate(945 0)"><g class="petal-8-f"><g class="petal-8-s"><g class="petal-8-b"><use href="#petalBroad" fill="url(#darkPetalGradBlush)" transform="scale(0.96)"/></g></g></g></g>
+  <g transform="translate(115 0)"><g class="petal-9-f"><g class="petal-9-s"><g class="petal-9-b"><use href="#petalFolded" fill="url(#darkPetalGradA)" transform="scale(0.98)"/></g></g></g></g>
+  <g transform="translate(415 0)"><g class="petal-10-f"><g class="petal-10-s"><g class="petal-10-b"><use href="#petalCup3D" fill="url(#darkPetalGradCream)" transform="scale(0.92)"/></g></g></g></g>
+  <g transform="translate(615 0)"><g class="petal-11-f"><g class="petal-11-s"><g class="petal-11-b"><use href="#petalSideCurl" fill="url(#darkPetalGradBlush)" transform="scale(0.96)"/></g></g></g></g>
+  <g transform="translate(808 0)"><g class="petal-12-f"><g class="petal-12-s"><g class="petal-12-b"><use href="#petalCrinkle" fill="url(#darkPetalGradA)" transform="scale(1.02)"/></g></g></g></g>
+  <g transform="translate(1175 0)"><g class="petal-13-f"><g class="petal-13-s"><g class="petal-13-b"><use href="#petalSquareFan" fill="url(#darkPetalGradCream)" transform="scale(0.94)"/></g></g></g></g>
+  <g transform="translate(1495 0)"><g class="petal-14-f"><g class="petal-14-s"><g class="petal-14-b"><use href="#petalBroad" fill="url(#darkPetalGradB)" transform="scale(1.06)"/></g></g></g></g>
+  <g transform="translate(340 0)"><g class="petal-15-f"><g class="petal-15-s"><g class="petal-15-b"><use href="#petalFolded" fill="url(#darkPetalGradDeep)" transform="scale(1.02)"/></g></g></g></g>
+  <g transform="translate(572 0)"><g class="petal-16-f"><g class="petal-16-s"><g class="petal-16-b"><use href="#petalTwist" fill="url(#darkPetalGradBlush)" transform="scale(0.98)"/></g></g></g></g>
+  <g transform="translate(888 0)"><g class="petal-17-f"><g class="petal-17-s"><g class="petal-17-b"><use href="#petalCup3D" fill="url(#darkPetalGradPeach)" transform="scale(1.00)"/></g></g></g></g>
+  <g transform="translate(1248 0)"><g class="petal-18-f"><g class="petal-18-s"><g class="petal-18-b"><use href="#petalCrinkle" fill="url(#darkPetalGradCream)" transform="scale(0.94)"/></g></g></g></g>
+  <g transform="translate(190 0)"><g class="petal-19-f"><g class="petal-19-s"><g class="petal-19-b"><use href="#petalMiniCup" fill="url(#darkPetalGradA)" transform="scale(0.96)"/></g></g></g></g>
+  <g transform="translate(320 0)"><g class="petal-20-f"><g class="petal-20-s"><g class="petal-20-b"><use href="#petalMiniFlake" fill="url(#darkPetalGradCream)" transform="scale(0.92)"/></g></g></g></g>
+  <g transform="translate(468 0)"><g class="petal-21-f"><g class="petal-21-s"><g class="petal-21-b"><use href="#petalMiniOval" fill="url(#darkPetalGradDeep)" transform="scale(0.88)"/></g></g></g></g>
+  <g transform="translate(652 0)"><g class="petal-22-f"><g class="petal-22-s"><g class="petal-22-b"><use href="#petalMiniCup" fill="url(#darkPetalGradPeach)" transform="scale(0.82)"/></g></g></g></g>
+  <g transform="translate(762 0)"><g class="petal-23-f"><g class="petal-23-s"><g class="petal-23-b"><use href="#petalMiniFlake" fill="url(#darkPetalGradA)" transform="scale(0.84)"/></g></g></g></g>
+  <g transform="translate(918 0)"><g class="petal-24-f"><g class="petal-24-s"><g class="petal-24-b"><use href="#petalMiniOval" fill="url(#darkPetalGradCream)" transform="scale(0.90)"/></g></g></g></g>
+  <g transform="translate(1024 0)"><g class="petal-25-f"><g class="petal-25-s"><g class="petal-25-b"><use href="#petalMiniCup" fill="url(#darkPetalGradDeep)" transform="scale(0.86)"/></g></g></g></g>
+  <g transform="translate(1142 0)"><g class="petal-26-f"><g class="petal-26-s"><g class="petal-26-b"><use href="#petalMiniFlake" fill="url(#darkPetalGradBlush)" transform="scale(0.98)"/></g></g></g></g>
+  <g transform="translate(1290 0)"><g class="petal-27-f"><g class="petal-27-s"><g class="petal-27-b"><use href="#petalMiniOval" fill="url(#darkPetalGradA)" transform="scale(0.82)"/></g></g></g></g>
+  <g transform="translate(1386 0)"><g class="petal-28-f"><g class="petal-28-s"><g class="petal-28-b"><use href="#petalMiniCup" fill="url(#darkPetalGradCream)" transform="scale(0.90)"/></g></g></g></g>
+  <g transform="translate(1482 0)"><g class="petal-29-f"><g class="petal-29-s"><g class="petal-29-b"><use href="#petalMiniFlake" fill="url(#darkPetalGradDeep)" transform="scale(0.86)"/></g></g></g></g>
+  <g transform="translate(268 0)"><g class="petal-30-f"><g class="petal-30-s"><g class="petal-30-b"><use href="#petalMiniOval" fill="url(#darkPetalGradPeach)" transform="scale(0.94)"/></g></g></g></g>
+  <g transform="translate(838 0)"><g class="petal-31-f"><g class="petal-31-s"><g class="petal-31-b"><use href="#petalMiniFlake" fill="url(#darkPetalGradCream)" transform="scale(0.78)"/></g></g></g></g>
+  <g transform="translate(1208 0)"><g class="petal-32-f"><g class="petal-32-s"><g class="petal-32-b"><use href="#petalMiniCup" fill="url(#darkPetalGradBlush)" transform="scale(0.80)"/></g></g></g></g>
+
+  <!-- 6. Luminous Warm-Pearl & Rose-Gold Bokeh Motes -->
+  <g>
+    <g transform="translate(310 112)"><circle r="11" fill="url(#darkBokehPearl)" class="mote-a"/></g>
+    <g transform="translate(468 232)"><circle r="8.5" fill="url(#darkBokehRose)" class="mote-b"/></g>
+    <g transform="translate(618 148)"><circle r="12" fill="url(#darkBokehPearl)" class="mote-c"/></g>
+    <g transform="translate(762 92)"><circle r="9" fill="url(#darkBokehRose)" class="mote-d"/></g>
+    <g transform="translate(888 184)"><circle r="11.5" fill="url(#darkBokehPearl)" class="mote-e"/></g>
+    <g transform="translate(1018 122)"><circle r="8" fill="url(#darkBokehRose)" class="mote-f"/></g>
+    <g transform="translate(1156 236)"><circle r="10.5" fill="url(#darkBokehPearl)" class="mote-a"/></g>
+    <g transform="translate(1292 162)"><circle r="9.5" fill="url(#darkBokehPearl)" class="mote-c"/></g>
+    <g transform="translate(1436 126)"><circle r="8" fill="url(#darkBokehRose)" class="mote-e"/></g>
+    <g transform="translate(215 268)"><circle r="9" fill="url(#darkBokehPearl)" class="mote-d"/></g>
+    <g transform="translate(665 342)"><circle r="8.5" fill="url(#darkBokehRose)" class="mote-f"/></g>
+    <g transform="translate(945 318)"><circle r="10" fill="url(#darkBokehRose)" class="mote-b"/></g>
+  </g>
+
+  <!-- 7. Seamless Velvet Plum Bottom Veil -->
+  <rect y="580" width="1600" height="420" fill="url(#darkBottomVeil)"/>
+</svg>
